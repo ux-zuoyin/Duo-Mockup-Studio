@@ -1,0 +1,96 @@
+<p align="center">
+  <img src="./assets/icon.webp" width="104" alt="Duo Mockup Studio">
+</p>
+
+<h1 align="center">Duo Mockup Studio</h1>
+
+<p align="center">
+  A lightweight 3D mockup studio for foldable devices, built for designers.
+</p>
+
+<p align="center">
+  <strong>English</strong> &nbsp; / &nbsp; <a href="./README.zh-Hans.md">简体中文</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest"><img src="./assets/mac-en.png" alt="Check macOS download availability" width="256"></a>
+  <br>
+  <sub>Apple Silicon · macOS 13 or later · Installer on hold pending model distribution rights</sub>
+</p>
+
+![The Solstice clock design spanning both halves of a device in Book posture](./assets/hero.png)
+
+## One design, from phone to laptop
+
+Watch the cover screen open into a tablet, turn upright and fold into a laptop. This 10-second clip comes straight from the **Posture Showcase** preset.
+
+[![Animated preview of the Posture Showcase export](./assets/showcase.gif)](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4)
+
+[Download the original MP4](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · 720p · 24 fps
+
+## Work with your own screens
+
+- **Preview artwork in place.** Drop in a design or a screen recording. Assign separate portrait and landscape artwork to the cover and inner displays.
+- **Set the angle.** Drag the hinge, orbit with the view gizmo or enter exact rotation values. Compare closed and open devices side by side.
+- **Prepare a presentation.** Copy a transparent PNG, export several postures at once or render a video. The editing controls stay out of the frame.
+
+![The macOS editor with the view gizmo, posture toolbar and inspector](./assets/editor.png)
+
+## Six device postures
+
+The first two views use the cover screen. The other four use the inner display. Choose a starting posture, then drag the device to adjust the hinge.
+
+| Closed | Tent | Landscape |
+| :---: | :---: | :---: |
+| ![Closed](./assets/closed.png) | ![Tent](./assets/tent.png) | ![Landscape](./assets/landscape.png) |
+| **Book** | **Portrait** | **Laptop** |
+| ![Book](./assets/book.png) | ![Portrait](./assets/portrait.png) | ![Laptop](./assets/laptop.png) |
+
+## Motion presets
+
+| Preset | Default length | Motion |
+| --- | ---: | --- |
+| Elegant Unfold | 4 s | Start on the cover and ease into a flat, front-facing view. |
+| Sway | 6 s | Sweep 25° to either side and return to the starting angle. |
+| Orbit | 8 s | Turn through 360° at constant speed. |
+| Posture Showcase | 10 s | Open, rotate to portrait and settle into the laptop posture. |
+
+Also available in the motion picker are Float, Rotate, Half Fold, Dolly In and Compare Postures. Use Fixed Camera to keep the device still while a screen recording plays.
+
+## Shortcuts
+
+| Action | Gesture or shortcut |
+| --- | --- |
+| Fold or unfold | Drag the device |
+| Rotate freely / constrain to one axis | Hold Space / Space + ⇧ and drag |
+| Roll / switch to a standard view | Drag the navigation ring / click an axis tip |
+| Zoom / fit | Scroll or pinch / ⌘0 |
+| Return to front view | Double-click the canvas |
+| Play or pause video | Tap Space |
+| Copy transparent PNG / copy with background | ⌘C / ⇧⌘C |
+| Paste artwork / export | ⌘V / ⌘E |
+| Undo / redo | ⌘Z / ⇧⌘Z |
+| Clean preview / cancel | Tab / Esc |
+| Settings | ⌘, |
+
+## Installation
+
+**The v1.0.0 installer is on hold.** The [latest release](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest) includes the demo while we confirm permission to distribute the bundled 3D models. GitHub’s automatic source archives contain this page and its media only.
+
+The local build targets Apple Silicon and macOS 13 or later. It uses an ad hoc signature and has not been notarized by Apple. Gatekeeper may block it. Once an installer is available, verify its SHA-256 checksum, open the disk image and drag Duo Mockup Studio into Applications.
+
+## Release notes
+
+[Version 1.0.0](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0) · [Changelog](./CHANGELOG.md)
+
+## Feedback
+
+[Open an issue](https://github.com/ux-zuoyin/Duo-Mockup-Studio/issues) with your macOS version, Mac chip and steps to reproduce the problem. Remove private designs and file paths before sharing screenshots.
+
+---
+
+© 2026 [Zuoyin](https://zuoyindesign.cn) · Duo Mockup Studio
+
+3D models supplied by [UnknownOrigin](https://sketchfab.com/UnknownOrigin) on Sketchfab · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [Model license](https://sketchfab.com/licenses)
+
+The models remain the property of their rights holders. Extracting, reproducing, republishing, retransmitting, redistributing or otherwise using them as standalone files is prohibited. These are unofficial device visualizations. Apple is not affiliated with this project.
