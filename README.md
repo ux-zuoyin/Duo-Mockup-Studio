@@ -26,11 +26,11 @@ Watch the cover screen open into a tablet, turn upright and fold into a laptop. 
 
 [![Animated preview of the Posture Showcase export](./assets/showcase.gif)](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4)
 
-[Download the original MP4](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · 720p · 24 fps
+[Download the original MP4](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · 1080p · 60 fps
 
 ## Work with your own screens
 
-- **Preview artwork in place.** Drop in a design or a screen recording. Assign separate portrait and landscape artwork to the cover and inner displays.
+- **Preview artwork in place.** Drop in a design or a screen recording. Use one portrait design for the cover and separate landscape and portrait designs for the inner display.
 - **Set the angle.** Drag the hinge, orbit with the view gizmo or enter exact rotation values. Compare closed and open devices side by side.
 - **Prepare a presentation.** Copy a transparent PNG, export several postures at once or render a video. The editing controls stay out of the frame.
 
@@ -38,7 +38,7 @@ Watch the cover screen open into a tablet, turn upright and fold into a laptop. 
 
 ## Six device postures
 
-The first two views use the cover screen. The other four use the inner display. Choose a starting posture, then drag the device to adjust the hinge.
+Closed and Tent now share the same portrait cover artwork by default. To use a landscape design in Tent, enable **Separate Tent Artwork** under **Manage Artwork → Cover**. Turning it off keeps the landscape file for later. The four other postures use the inner display.
 
 | Closed | Tent | Landscape |
 | :---: | :---: | :---: |
@@ -53,7 +53,7 @@ The first two views use the cover screen. The other four use the inner display. 
 | Elegant Unfold | 4 s | Start on the cover and ease into a flat, front-facing view. |
 | Sway | 6 s | Sweep 25° to either side and return to the starting angle. |
 | Orbit | 8 s | Turn through 360° at constant speed. |
-| Posture Showcase | 10 s | Open, rotate to portrait and settle into the laptop posture. |
+| Posture Showcase | 10 s | Open from the left, turn upright and fold into a laptop. |
 
 Also available in the motion picker are Float, Rotate, Half Fold, Dolly In and Compare Postures. Use Fixed Camera to keep the device still while a screen recording plays.
 
