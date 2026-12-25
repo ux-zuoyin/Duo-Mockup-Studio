@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest"><img src="./assets/mac-zh.png" alt="查看 macOS 下载状态" width="256"></a>
+  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg"><img src="./assets/mac-zh.png" alt="下载 macOS 版" width="256"></a>
   <br>
-  <sub>Apple Silicon · macOS 13 及以上 · 模型分发许可待确认，安装包暂未开放下载</sub>
+  <sub>Apple Silicon · macOS 13 及以上 · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest">版本说明</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256">SHA-256</a></sub>
 </p>
 
 ![Solstice 时钟设计稿在左右折叠的内屏上展开](./assets/hero.png)
@@ -75,9 +75,11 @@
 
 ## 安装说明
 
-**v1.0.0 安装包暂缓公开。** 内置三维模型的分发许可仍待确认。[最新版本页](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest) 目前提供演示视频。GitHub 自动生成的源码压缩包仅含产品文档和展示素材。
+v1.0.0 适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本。此版本使用临时签名（ad hoc），未经 Apple 公证，系统可能阻止打开。
 
-本地版本适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本。当前使用临时签名（ad hoc），未经 Apple 公证，系统可能阻止打开。安装包开放下载后，请先核对 SHA-256 校验值，再打开磁盘映像，将 Duo Mockup Studio 拖入「应用程序」。
+1. 将 [macOS 安装包](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg) 和对应的 [SHA-256 校验文件](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256) 下载到同一文件夹。
+2. 在该文件夹中打开终端，运行 `shasum -a 256 -c Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256`，确认结果为 `OK`。
+3. 打开校验通过的 DMG，将 Duo Mockup Studio 拖入「应用程序」。
 
 ## 更新日志
 
@@ -93,4 +95,4 @@
 
 三维模型由 [UnknownOrigin](https://sketchfab.com/UnknownOrigin) 在 Sketchfab 提供 · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [模型许可](https://sketchfab.com/licenses)
 
-模型权利归各自权利人所有。禁止将模型作为独立文件提取、复制、重新发布、转发、分发或另作他用。设备效果图为非官方演示，本项目与 Apple 无关联。
+模型随应用分发的许可仍待确认。模型权利归各自权利人所有。禁止将模型作为独立文件提取、复制、重新发布、转发、分发或另作他用。设备效果图为非官方演示，本项目与 Apple 无关联。

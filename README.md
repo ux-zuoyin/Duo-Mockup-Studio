@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest"><img src="./assets/mac-en.png" alt="Check macOS download availability" width="256"></a>
+  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg"><img src="./assets/mac-en.png" alt="Download for macOS" width="256"></a>
   <br>
-  <sub>Apple Silicon · macOS 13 or later · Installer on hold pending model distribution rights</sub>
+  <sub>Apple Silicon · macOS 13 or later · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest">Release notes</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256">SHA-256</a></sub>
 </p>
 
 ![The Solstice clock design spanning both halves of a device in Book posture](./assets/hero.png)
@@ -75,9 +75,11 @@ Also available in the motion picker are Float, Rotate, Half Fold, Dolly In and C
 
 ## Installation
 
-**The v1.0.0 installer is on hold.** The [latest release](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest) includes the demo while we confirm permission to distribute the bundled 3D models. GitHub’s automatic source archives contain this page and its media only.
+Duo Mockup Studio v1.0.0 runs on Apple Silicon Macs with macOS 13 or later. This build is signed ad hoc and has not been notarized by Apple. Gatekeeper may prevent it from opening.
 
-The local build targets Apple Silicon and macOS 13 or later. It uses an ad hoc signature and has not been notarized by Apple. Gatekeeper may block it. Once an installer is available, verify its SHA-256 checksum, open the disk image and drag Duo Mockup Studio into Applications.
+1. Download the [macOS disk image](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg) and its [SHA-256 file](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256) to the same folder.
+2. In that folder, run `shasum -a 256 -c Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256` in Terminal and check for `OK`.
+3. Open the verified DMG and drag Duo Mockup Studio into Applications.
 
 ## Release notes
 
@@ -93,4 +95,4 @@ The local build targets Apple Silicon and macOS 13 or later. It uses an ad hoc s
 
 3D models supplied by [UnknownOrigin](https://sketchfab.com/UnknownOrigin) on Sketchfab · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [Model license](https://sketchfab.com/licenses)
 
-The models remain the property of their rights holders. Extracting, reproducing, republishing, retransmitting, redistributing or otherwise using them as standalone files is prohibited. These are unofficial device visualizations. Apple is not affiliated with this project.
+Permission to distribute the models within this app remains unconfirmed. The models remain the property of their rights holders. Extracting, reproducing, republishing, retransmitting, redistributing or otherwise using them as standalone files is prohibited. These are unofficial device visualizations. Apple is not affiliated with this project.
