@@ -30,7 +30,8 @@ Watch the cover screen open into a tablet, turn upright and fold into a laptop. 
 
 ## Work with your own screens
 
-- **Preview artwork in place.** Drop in a design or a screen recording. Use one portrait design for the cover and separate landscape and portrait designs for the inner display.
+- **Replace a set of designs.** Drop in three files in any order. Duo matches them to **Cover Portrait**, **Inner Landscape** and **Inner Portrait** by size and aspect ratio. It asks for your input only if a match is unclear or multiple files match the same screen. Separate Tent artwork stays in place.
+- **Clear all artwork.** Click **Clear All** next to **Manage Artwork** to remove all designs and screen recordings, including separate Tent artwork. Press ⌘Z to undo a clear or a batch replacement.
 - **Set the angle.** Drag the hinge, orbit with the view gizmo or enter exact rotation values. Compare closed and open devices side by side.
 - **Prepare a presentation.** Copy a transparent PNG, export several postures at once or render a video. The editing controls stay out of the frame.
 
@@ -82,6 +83,8 @@ Duo Mockup Studio v1.0.0 runs on Apple Silicon Macs with macOS 13 or later. This
 3. Open the verified DMG and drag Duo Mockup Studio into Applications.
 
 ## Release notes
+
+This build adds **Clear All** and one-step batch replacement. It also fixes washed-out colors in H.264 and HEVC video exports so they more closely match the image preview.
 
 [Version 1.0.0](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0) · [Changelog](./CHANGELOG.md)
 
