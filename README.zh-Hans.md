@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg"><img src="./assets/mac-zh.png" alt="下载 macOS 版" width="256"></a>
+  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4">观看 10 秒演示</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0">版本说明</a>
   <br>
-  <sub>Apple Silicon · macOS 13 及以上 · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest">版本说明</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256">SHA-256</a></sub>
+  <sub>安装包暂停下载</sub>
 </p>
 
 ![Solstice 时钟设计稿在左右折叠的内屏上展开](./assets/hero.png)
@@ -74,13 +74,11 @@
 | 纯净预览 / 取消操作 | Tab / Esc |
 | 设置 | ⌘, |
 
-## 安装说明
+## 下载状态
 
-v1.0.0 适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本。此版本使用临时签名（ad hoc），未经 Apple 公证，系统可能阻止打开。
+内置三维模型的分发授权尚待确认，暂不提供 macOS 安装包。你仍可观看演示、浏览截图或在 Issues 中反馈问题。
 
-1. 将 [macOS 安装包](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg) 和对应的 [SHA-256 校验文件](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256) 下载到同一文件夹。
-2. 在该文件夹中打开终端，运行 `shasum -a 256 -c Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256`，确认结果为 `OK`。
-3. 打开校验通过的 DMG，将 Duo Mockup Studio 拖入「应用程序」。
+v1.0.0 适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本。此前提供的版本采用临时签名，未经 Apple 公证。
 
 ## 更新日志
 

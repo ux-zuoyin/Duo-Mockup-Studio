@@ -13,9 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg"><img src="./assets/mac-en.png" alt="Download for macOS" width="256"></a>
+  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4">Watch the 10-second demo</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0">Release notes</a>
   <br>
-  <sub>Apple Silicon · macOS 13 or later · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest">Release notes</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/latest/download/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256">SHA-256</a></sub>
+  <sub>Installer downloads paused</sub>
 </p>
 
 ![The Solstice clock design spanning both halves of a device in Book posture](./assets/hero.png)
@@ -74,13 +74,11 @@ Also available in the motion picker are Float, Rotate, Half Fold, Dolly In and C
 | Clean preview / cancel | Tab / Esc |
 | Settings | ⌘, |
 
-## Installation
+## Availability
 
-Duo Mockup Studio v1.0.0 runs on Apple Silicon Macs with macOS 13 or later. This build is signed ad hoc and has not been notarized by Apple. Gatekeeper may prevent it from opening.
+Installer downloads are paused while we confirm permission to distribute the bundled 3D models. You can still watch the demo, browse screenshots and share feedback in Issues.
 
-1. Download the [macOS disk image](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg) and its [SHA-256 file](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256) to the same folder.
-2. In that folder, run `shasum -a 256 -c Duo-Mockup-Studio-v1.0.0-arm64.dmg.sha256` in Terminal and check for `OK`.
-3. Open the verified DMG and drag Duo Mockup Studio into Applications.
+Version 1.0.0 requires an Apple Silicon Mac running macOS 13 or later. The previously distributed build used an ad hoc signature and was not notarized by Apple.
 
 ## Release notes
 
