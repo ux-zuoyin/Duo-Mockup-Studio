@@ -1,99 +1,93 @@
-<p align="center">
-  <img src="./assets/icon.webp" width="104" alt="Duo Mockup Studio">
-</p>
+<p align="center"><img src="assets/icon.webp" width="88" alt="Duo Mockup Studio"></p>
 
 <h1 align="center">Duo Mockup Studio</h1>
 
-<p align="center">
-  A lightweight 3D mockup studio for foldable devices, built for designers.
-</p>
+<p align="center">为折叠屏设计的三维样机工具。换上你的设计稿，试试六种开合形态，再导出图片或动画。</p>
 
-<p align="center">
-  <strong>English</strong> &nbsp; / &nbsp; <a href="./README.zh-Hans.md">简体中文</a>
-</p>
+<p align="center">简体中文 · <a href="README.en.md">English</a></p>
 
-<p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4">Watch the 10-second demo</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0">Release notes</a>
-  <br>
-  <sub>Installer downloads paused</sub>
-</p>
+<!-- release:start -->
+**安装包暂停下载** · [观看 10 秒演示](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · [版本记录](CHANGELOG.md)
+<!-- release:end -->
 
-![The Solstice clock design spanning both halves of a device in Book posture](./assets/hero.png)
+![Solstice 时钟设计稿在左右折叠的内屏上展开](./assets/hero.png)
 
-## One design, from phone to laptop
+## 使用演示 · 从手机到小型笔记本
 
-Watch the cover screen open into a tablet, turn upright and fold into a laptop. This 10-second clip comes straight from the **Posture Showcase** preset.
+从外屏开始，展开成横向平板，转至纵向，再折成小型笔记本。这段 10 秒演示由客户端的「多形态展示」预设直接导出。
 
-[![Animated preview of the Posture Showcase export](./assets/showcase.gif)](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4)
+[![多形态展示视频预览](./assets/showcase.gif)](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4)
 
-[Download the original MP4](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · 1080p · 60 fps
+[下载原始 MP4 演示视频](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · 1080p · 60 fps
 
-## Work with your own screens
+## 在设备上预览自己的设计
 
-- **Replace a set of designs.** Drop in three files in any order. Duo matches them to **Cover Portrait**, **Inner Landscape** and **Inner Portrait** by size and aspect ratio. It asks for your input only if a match is unclear or multiple files match the same screen. Separate Tent artwork stays in place.
-- **Clear all artwork.** Click **Clear All** next to **Manage Artwork** to remove all designs and screen recordings, including separate Tent artwork. Press ⌘Z to undo a clear or a batch replacement.
-- **Set the angle.** Drag the hinge, orbit with the view gizmo or enter exact rotation values. Compare closed and open devices side by side.
-- **Prepare a presentation.** Copy a transparent PNG, export several postures at once or render a video. The editing controls stay out of the frame.
+- **整组替换设计稿。** 将外屏竖版、内屏横版和内屏竖版一起拖入，无需排序。应用会按尺寸和宽高比自动匹配，并保留单独上传的帐篷横版。只有匹配不明确或多份文件对应同一屏幕时，才会提示你指定位置或跳过。
+- **一键清空。** 点击「管理设计稿」右侧的「一键清空」，即可移除全部设计稿和录屏，包括单独上传的帐篷横版。清空和整组替换都可以按 ⌘Z 一步撤销。
+- **调整展示角度。** 拖动设备调节开合，用导航球旋转视角，或输入精确角度。也可以并排对比闭合与展开状态。
+- **输出展示素材。** 复制透明 PNG、批量导出多种形态，或生成演示视频。编辑控件不会出现在成片中。
 
-![The macOS editor with the view gizmo, posture toolbar and inspector](./assets/editor.png)
+![macOS 客户端中的视角导航球、形态工具栏和属性面板](./assets/editor.png)
 
-## Six device postures
+## 六种设备形态
 
-Closed and Tent now share the same portrait cover artwork by default. To use a landscape design in Tent, enable **Separate Tent Artwork** under **Manage Artwork → Cover**. Turning it off keeps the landscape file for later. The four other postures use the inner display.
+完全闭合和外屏支撑默认共用一张外屏竖版设计稿。如需为支撑形态单独设置横版，在「管理设计稿 → 外屏」开启「帐篷模式独立适配」。关闭后仍会保留已上传的横版素材。其余四种形态使用内屏。
 
-| Closed | Tent | Landscape |
+| 完全闭合 | 外屏支撑 | 横向展开 |
 | :---: | :---: | :---: |
-| ![Closed](./assets/closed.png) | ![Tent](./assets/tent.png) | ![Landscape](./assets/landscape.png) |
-| **Book** | **Portrait** | **Laptop** |
-| ![Book](./assets/book.png) | ![Portrait](./assets/portrait.png) | ![Laptop](./assets/laptop.png) |
+| ![完全闭合](./assets/closed.png) | ![外屏支撑](./assets/tent.png) | ![横向展开](./assets/landscape.png) |
+| **左右折叠** | **纵向展开** | **上下折叠** |
+| ![左右折叠](./assets/book.png) | ![纵向展开](./assets/portrait.png) | ![上下折叠](./assets/laptop.png) |
 
-## Motion presets
+## 动画预设
 
-| Preset | Default length | Motion |
+| 预设 | 默认时长 | 动作 |
 | --- | ---: | --- |
-| Elegant Unfold | 4 s | Start on the cover and ease into a flat, front-facing view. |
-| Sway | 6 s | Sweep 25° to either side and return to the starting angle. |
-| Orbit | 8 s | Turn through 360° at constant speed. |
-| Posture Showcase | 10 s | Open from the left, turn upright and fold into a laptop. |
+| 优雅展开 | 4 秒 | 从外屏缓缓展开，最终正面展示完整内屏。 |
+| 左右摇摆 | 6 秒 | 向左右各偏转 25°，回到初始角度。 |
+| 环绕展示 | 8 秒 | 匀速旋转一周，展示正面、边框与背面。 |
+| 多形态展示 | 10 秒 | 从左侧翻开，转至纵向，再停在上下折叠形态。 |
 
-Also available in the motion picker are Float, Rotate, Half Fold, Dolly In and Compare Postures. Use Fixed Camera to keep the device still while a screen recording plays.
+还可选择轻盈悬浮、横竖切换、折叠悬停、镜头推进和形态对比。需要专注展示录屏时，选择「固定镜头」即可保持设备静止。
 
-## Shortcuts
+## 快捷操作
 
-| Action | Gesture or shortcut |
+| 操作 | 手势或快捷键 |
 | --- | --- |
-| Fold or unfold | Drag the device |
-| Rotate freely / constrain to one axis | Hold Space / Space + ⇧ and drag |
-| Roll / switch to a standard view | Drag the navigation ring / click an axis tip |
-| Zoom / fit | Scroll or pinch / ⌘0 |
-| Return to front view | Double-click the canvas |
-| Play or pause video | Tap Space |
-| Copy transparent PNG / copy with background | ⌘C / ⇧⌘C |
-| Paste artwork / export | ⌘V / ⌘E |
-| Undo / redo | ⌘Z / ⇧⌘Z |
-| Clean preview / cancel | Tab / Esc |
-| Settings | ⌘, |
+| 折叠或展开 | 拖动设备 |
+| 自由旋转 / 单轴旋转 | 按住空格 / 空格 + ⇧ 拖动 |
+| 平面旋转 / 标准视图 | 拖动导航球外环 / 点击轴端点 |
+| 缩放 / 适应画布 | 滚轮或双指捏合 / ⌘0 |
+| 恢复正面 | 双击画布 |
+| 播放或暂停视频 | 轻按空格 |
+| 复制透明 PNG / 含背景复制 | ⌘C / ⇧⌘C |
+| 粘贴设计稿 / 导出 | ⌘V / ⌘E |
+| 撤销 / 重做 | ⌘Z / ⇧⌘Z |
+| 纯净预览 / 取消操作 | Tab / Esc |
+| 设置 | ⌘, |
 
-## Availability
+## 安装与下载状态
 
-Installer downloads are paused while we confirm permission to distribute the bundled 3D models. You can still watch the demo, browse screenshots and share feedback in Issues.
+内置三维模型的分发授权尚待确认，暂不提供 macOS 安装包。你仍可观看演示、浏览截图或在 Issues 中反馈问题。
 
-Version 1.0.0 requires an Apple Silicon Mac running macOS 13 or later. The previously distributed build used an ad hoc signature and was not notarized by Apple.
+v1.0.0 适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本。此前提供的版本采用临时签名，未经 Apple 公证。
 
-## Release notes
+## 更新日志
 
-This build adds **Clear All** and one-step batch replacement. It also fixes washed-out colors in H.264 and HEVC video exports so they more closely match the image preview.
+本次新增「一键清空」和设计稿整组替换，修复了 H.264 和 HEVC 视频导出后画面发灰、饱和度偏低的问题，成片颜色更接近图片预览。
 
-[Version 1.0.0](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0) · [Changelog](./CHANGELOG.md)
+[查看 v1.0.0](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0) · [全部记录](./CHANGELOG.md)
 
-## Feedback
+## 问题反馈
 
-[Open an issue](https://github.com/ux-zuoyin/Duo-Mockup-Studio/issues) with your macOS version, Mac chip and steps to reproduce the problem. Remove private designs and file paths before sharing screenshots.
+请在 [Issues](https://github.com/ux-zuoyin/Duo-Mockup-Studio/issues) 中说明 macOS 版本、Mac 芯片和复现步骤。上传截图前，请隐去私人设计稿和本地文件路径。
 
----
+## 作者与版权
 
-© 2026 [Zuoyin](https://zuoyindesign.cn) · Duo Mockup Studio
+[Zuoyin](https://zuoyindesign.cn) · 产品体验设计师，独立设计与开发 Duo Mockup Studio。我用 AI Coding 将交互原型做成日常可以使用的产品。
 
-3D models supplied by [UnknownOrigin](https://sketchfab.com/UnknownOrigin) on Sketchfab · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [Model license](https://sketchfab.com/licenses)
+© 2026 Zuoyin。Duo Mockup Studio 为闭源软件。本仓库用于产品展示、版本记录与反馈，未授予软件源码或展示素材的再分发许可。第三方内容的权利归各自权利人所有。
 
-Permission to distribute the models within this app remains unconfirmed. The models remain the property of their rights holders. Extracting, reproducing, republishing, retransmitting, redistributing or otherwise using them as standalone files is prohibited. These are unofficial device visualizations. Apple is not affiliated with this project.
+三维模型由 [UnknownOrigin](https://sketchfab.com/UnknownOrigin) 在 Sketchfab 提供 · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [模型许可](https://sketchfab.com/licenses)
+
+模型随应用分发的许可仍待确认。模型权利归各自权利人所有。禁止将模型作为独立文件提取、复制、重新发布、转发、分发或另作他用。设备效果图为非官方演示，本项目与 Apple 无关联。

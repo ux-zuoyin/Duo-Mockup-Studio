@@ -1,6 +1,6 @@
 # Duo Mockup Studio
 
-[English](./README.md) · [简体中文](./README.zh-Hans.md)
+[English](./README.en.md) · [简体中文](./README.zh-Hans.md)
 
 ## v1.0.0 · Updated build / 构建更新
 

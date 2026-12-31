@@ -1,26 +1,18 @@
-<p align="center">
-  <img src="./assets/icon.webp" width="104" alt="Duo Mockup Studio">
-</p>
+<p align="center"><img src="assets/icon.webp" width="88" alt="Duo Mockup Studio"></p>
 
 <h1 align="center">Duo Mockup Studio</h1>
 
-<p align="center">
-  一款为设计师打造的折叠屏三维样机工具，支持设计稿实时预览、自由视角调整、设备形态切换以及图片和动画视频导出。
-</p>
+<p align="center">为折叠屏设计的三维样机工具。换上你的设计稿，试试六种开合形态，再导出图片或动画。</p>
 
-<p align="center">
-  <a href="./README.md">English</a> &nbsp; / &nbsp; <strong>简体中文</strong>
-</p>
+<p align="center">简体中文 · <a href="README.en.md">English</a></p>
 
-<p align="center">
-  <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4">观看 10 秒演示</a> · <a href="https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/tag/v1.0.0">版本说明</a>
-  <br>
-  <sub>安装包暂停下载</sub>
-</p>
+<!-- release:start -->
+**安装包暂停下载** · [观看 10 秒演示](https://github.com/ux-zuoyin/Duo-Mockup-Studio/releases/download/v1.0.0/Duo-Mockup-Studio-v1.0.0-demo.mp4) · [版本记录](CHANGELOG.md)
+<!-- release:end -->
 
 ![Solstice 时钟设计稿在左右折叠的内屏上展开](./assets/hero.png)
 
-## 从手机到小型笔记本
+## 使用演示 · 从手机到小型笔记本
 
 从外屏开始，展开成横向平板，转至纵向，再折成小型笔记本。这段 10 秒演示由客户端的「多形态展示」预设直接导出。
 
@@ -74,7 +66,7 @@
 | 纯净预览 / 取消操作 | Tab / Esc |
 | 设置 | ⌘, |
 
-## 下载状态
+## 安装与下载状态
 
 内置三维模型的分发授权尚待确认，暂不提供 macOS 安装包。你仍可观看演示、浏览截图或在 Issues 中反馈问题。
 
@@ -90,9 +82,11 @@ v1.0.0 适用于搭载 Apple Silicon 的 Mac，要求 macOS 13 或更高版本�
 
 请在 [Issues](https://github.com/ux-zuoyin/Duo-Mockup-Studio/issues) 中说明 macOS 版本、Mac 芯片和复现步骤。上传截图前，请隐去私人设计稿和本地文件路径。
 
----
+## 作者与版权
 
-© 2026 [Zuoyin](https://zuoyindesign.cn) · Duo Mockup Studio
+[Zuoyin](https://zuoyindesign.cn) · 产品体验设计师，独立设计与开发 Duo Mockup Studio。我用 AI Coding 将交互原型做成日常可以使用的产品。
+
+© 2026 Zuoyin。Duo Mockup Studio 为闭源软件。本仓库用于产品展示、版本记录与反馈，未授予软件源码或展示素材的再分发许可。第三方内容的权利归各自权利人所有。
 
 三维模型由 [UnknownOrigin](https://sketchfab.com/UnknownOrigin) 在 Sketchfab 提供 · [Night Sky](https://sketchfab.com/3d-models/apple-iphone-duo-fold-night-sky-2026-animated-8dc41fb71bba4b99aa60f8186793f849) · [Star White](https://sketchfab.com/3d-models/apple-iphone-duo-fold-star-white-2026-animated-240492141edd4594ae13082a7fcbbb29) · [模型许可](https://sketchfab.com/licenses)
 
